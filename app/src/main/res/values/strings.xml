@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">OpenPhoneUse</string>
+    <string name="accessibility_service_description">OpenPhoneUse is an AI assistant that reads the screen and taps and types in apps only to do the tasks you ask for. While it works on a task, the screen content of that task is sent to the AI provider you connected. You can stop it at any time, and it asks before paying, and before sending or deleting anything you did not ask for.</string>
+    <string name="tab_chat">Chat</string>
+    <string name="tab_routines">Routines</string>
+    <string name="tab_memory">Memory</string>
+    <string name="tab_settings">Settings</string>
+    <string name="home_ask">Ask me anything</string>
+    <string name="home_thinking">Thinking</string>
+    <string name="home_working">Working</string>
+    <string name="home_stop">Stop</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_search">Search settings</string>
+    <string name="settings_ai_models">AI models</string>
+    <string name="settings_agent_team">Agent team</string>
+    <string name="settings_permissions">Permissions</string>
+    <string name="settings_phone_control">Phone control</string>
+    <string name="settings_privacy">Privacy and data</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_voice">Voice</string>
+    <string name="settings_display">Display</string>
+    <string name="settings_usage">Usage</string>
+    <string name="settings_advanced">Advanced</string>
+    <string name="settings_about">About</string>
+    <string name="plan_today">Today's plan</string>
+    <string name="plan_task_name">Task name</string>
+    <string name="plan_auto_run">Auto-run</string>
+    <string name="plan_add">Add to today</string>
+    <string name="confirm_send">Confirm send</string>
+    <string name="confirm_delete">Confirm delete</string>
+    <string name="confirm_payment">Confirm payment</string>
+    <string name="confirm_allow">Allow</string>
+    <string name="confirm_decline">Decline</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_save">Save</string>
+    <string name="common_close">Close</string>
+    <string name="common_back">Back</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_edit">Edit</string>
+</resources>

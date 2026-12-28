@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">OpenPhoneUse مساعد ذكاء اصطناعي يقرأ الشاشة وينقر ويكتب في التطبيقات فقط لتنفيذ المهام التي تطلبها. أثناء تنفيذ المهمة، يُرسَل محتوى شاشتها إلى مزوّد الذكاء الاصطناعي الذي ربطته. يمكنك إيقافه في أي وقت، ويسألك قبل الدفع، وقبل الإرسال أو الحذف ما لم تطلب ذلك.</string>
+    <string name="tab_chat">المحادثة</string>
+    <string name="tab_routines">الروتينات</string>
+    <string name="tab_memory">الذاكرة</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="home_ask">اسألني أي شيء</string>
+    <string name="home_thinking">بيفكر</string>
+    <string name="home_working">شغال</string>
+    <string name="home_stop">إيقاف</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_search">ابحث في الإعدادات</string>
+    <string name="settings_ai_models">نماذج الذكاء الاصطناعي</string>
+    <string name="settings_agent_team">فريق الوكلاء</string>
+    <string name="settings_permissions">الصلاحيات</string>
+    <string name="settings_phone_control">التحكم بالموبايل</string>
+    <string name="settings_privacy">الخصوصية والبيانات</string>
+    <string name="settings_notifications">الإشعارات</string>
+    <string name="settings_voice">الصوت</string>
+    <string name="settings_display">العرض</string>
+    <string name="settings_usage">الاستخدام</string>
+    <string name="settings_advanced">متقدم</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="plan_today">خطة النهاردة</string>
+    <string name="plan_task_name">اسم المهمة</string>
+    <string name="plan_auto_run">تشغيل تلقائي</string>
+    <string name="plan_add">ضيف لخطة النهاردة</string>
+    <string name="confirm_send">تأكيد الإرسال</string>
+    <string name="confirm_delete">تأكيد الحذف</string>
+    <string name="confirm_payment">تأكيد الدفع</string>
+    <string name="confirm_allow">اسمح</string>
+    <string name="confirm_decline">ارفض</string>
+    <string name="common_cancel">إلغاء</string>
+    <string name="common_save">حفظ</string>
+    <string name="common_close">إغلاق</string>
+    <string name="common_back">رجوع</string>
+    <string name="common_delete">حذف</string>
+    <string name="common_edit">تعديل</string>
+</resources>
